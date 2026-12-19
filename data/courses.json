@@ -1,0 +1,44 @@
+{
+    "ACA": {
+        "course_name": "Advanced Computer Architecture",
+        "lectures": {
+            "3": {
+                "title": "Cache Coherence",
+                "source": [
+                    "lecture03.pdf"
+                ],
+                "paragraphs": {
+                    "ACA-L03-P01": {
+                        "text": "...",
+                        "page": 12,
+                        "section": "Snooping Protocol"
+                    },
+                    "ACA-L03-P02": {
+                        "text": "...",
+                        "page": 13,
+                        "section": "Snooping Protocol"
+                    }
+                },
+                "exercises": [
+                    {
+                        "id": "ACA-L03-EX01",
+                        "question": "...",
+                        "difficulty": 2,
+                        "related_paragraph": [
+                            "ACA-L03-P01",
+                            "ACA-L03-P02"
+                        ]
+                    },
+                    {
+                        "id": "ACA-L03-EX02",
+                        "question": "...",
+                        "difficulty": 4,
+                        "related_paragraph": [
+                            "ACA-L03-P02"
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}
